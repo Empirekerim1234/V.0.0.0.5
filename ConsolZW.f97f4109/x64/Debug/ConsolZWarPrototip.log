@@ -1,0 +1,42 @@
+﻿  Source.cpp
+C:\Users\kerim\Desktop\ConsolZWarPrototip\ConsolZWarPrototip\WoldSetup.h(33,74): warning C4267: 'bağımsız değişken': 'size_t' - 'const int' dönüşümü; veri kaybı olabilir
+  ('Source.cpp' kaynak dosyası derleniyor)
+  
+C:\Users\kerim\Desktop\ConsolZWarPrototip\ConsolZWarPrototip\Renderi.h(25,25): warning C4267: 'başlatılıyor': 'size_t' - 'int' dönüşümü; veri kaybı olabilir
+  ('Source.cpp' kaynak dosyası derleniyor)
+  
+C:\Users\kerim\Desktop\ConsolZWarPrototip\ConsolZWarPrototip\Renderi.h(32,21): warning C4267: 'başlatılıyor': 'size_t' - 'int' dönüşümü; veri kaybı olabilir
+  ('Source.cpp' kaynak dosyası derleniyor)
+  
+C:\Users\kerim\Desktop\ConsolZWarPrototip\ConsolZWarPrototip\Renderi.h(39,20): warning C4267: 'başlatılıyor': 'size_t' - 'int' dönüşümü; veri kaybı olabilir
+  ('Source.cpp' kaynak dosyası derleniyor)
+  
+C:\Users\kerim\Desktop\ConsolZWarPrototip\ConsolZWarPrototip\Renderi.h(75,23): warning C4309: 'başlatılıyor': sabit değer kesildi
+  ('Source.cpp' kaynak dosyası derleniyor)
+  
+C:\Users\kerim\Desktop\ConsolZWarPrototip\ConsolZWarPrototip\Renderi.h(105,27): warning C4309: 'başlatılıyor': sabit değer kesildi
+  ('Source.cpp' kaynak dosyası derleniyor)
+  
+C:\Users\kerim\Desktop\ConsolZWarPrototip\ConsolZWarPrototip\Renderi.h(126,25): warning C4267: 'başlatılıyor': 'size_t' - 'int' dönüşümü; veri kaybı olabilir
+  ('Source.cpp' kaynak dosyası derleniyor)
+  
+C:\Users\kerim\Desktop\ConsolZWarPrototip\ConsolZWarPrototip\Renderi.h(140,27): warning C4267: 'başlatılıyor': 'size_t' - 'int' dönüşümü; veri kaybı olabilir
+  ('Source.cpp' kaynak dosyası derleniyor)
+  
+C:\Users\kerim\Desktop\ConsolZWarPrototip\ConsolZWarPrototip\Renderi.h(141,26): warning C4267: 'başlatılıyor': 'size_t' - 'int' dönüşümü; veri kaybı olabilir
+  ('Source.cpp' kaynak dosyası derleniyor)
+  
+C:\Users\kerim\Desktop\ConsolZWarPrototip\ConsolZWarPrototip\Renderi.h(151,24): warning C4309: 'başlatılıyor': sabit değer kesildi
+  ('Source.cpp' kaynak dosyası derleniyor)
+  
+C:\Users\kerim\Desktop\ConsolZWarPrototip\ConsolZWarPrototip\Renderi.h(159,23): warning C4267: 'başlatılıyor': 'size_t' - 'int' dönüşümü; veri kaybı olabilir
+  ('Source.cpp' kaynak dosyası derleniyor)
+  
+C:\Users\kerim\Desktop\ConsolZWarPrototip\ConsolZWarPrototip\Renderi.h(160,29): warning C4267: 'başlatılıyor': 'size_t' - 'int' dönüşümü; veri kaybı olabilir
+  ('Source.cpp' kaynak dosyası derleniyor)
+  
+C:\Users\kerim\Desktop\ConsolZWarPrototip\ConsolZWarPrototip\Renderi.h(168,34): warning C4267: 'başlatılıyor': 'size_t' - 'int' dönüşümü; veri kaybı olabilir
+  ('Source.cpp' kaynak dosyası derleniyor)
+  
+C:\Users\kerim\Desktop\ConsolZWarPrototip\ConsolZWarPrototip\Source.cpp(14,12): warning C4244: 'bağımsız değişken': 'time_t' - 'unsigned int' dönüşümü; veri kaybı olabilir
+  ConsolZWarPrototip.vcxproj -> C:\Users\kerim\Desktop\ConsolZWarPrototip\ConsolZWarPrototip\x64\Debug\ConsolZWarPrototip.exe
